@@ -1,26 +1,37 @@
-# 🚀 [Automated Queen & Bee Detection System]
+# 🐝 Automated Bee Detection & Population Counting System
 
 ## 📌 Overview
-**[Project Name]** is an automated software testing and framework solution designed to perform end-to-end (E2E) testing, API validation, and performance checks. Built with security and scalability in mind, it leverages modern automation tools to ensure high-quality software delivery and seamless CI/CD integration.
+An AI-powered Computer Vision system designed to automate the detection, classification, and population counting of **Queen and Worker bees** from high-resolution imagery. Built using **YOLOv8** enhanced with **SAHI (Slicing Aided Hyper Inference)**, this project solves the challenge of detecting small, densely packed objects in complex hive environments with high precision.
+
+---
 
 ## ✨ Key Features
-* **Secure Configuration:** Implements environment variables and secrets management to prevent API key leakages.
-* **End-to-End Testing:** Complete UI automation using Cypress / Selenium.
-* **API Testing & Integration:** Automated REST API request validation.
-* **Scalable Architecture:** Modular design separating test scripts, environment setups, and configuration files.
+* **Multi-Class Detection:** Accurately classifies and detects Queen and Worker bees.
+* **Small Object Detection (SAHI Integration):** Utilizes image slicing techniques during inference to significantly boost precision on small, overlapping subjects.
+* **Automated Population Analytics:** Logs historical counts and population metrics into a lightweight **SQLite** database for tracking hive dynamics over time.
+* **Secure Environment Handling:** Configured with environment variables to keep model paths, API endpoints, and credentials safe.
 
-## 🛠️ Tech Stack & Tools
-* **Language:** JavaScript / Python
-* **Testing Framework:** Cypress / PyTest / Postman
-* **Environment:** Google Colab / Node.js
-* **Version Control:** Git & GitHub
+---
+
+## 🛠️ Tech Stack
+| Category | Technologies Used |
+| :--- | :--- |
+| **Core Frameworks** | Python, PyTorch |
+| **Computer Vision & Detection** | YOLOv8, SAHI (Slicing Aided Hyper Inference), OpenCV |
+| **Database & Logging** | SQLite |
+| **Development Environment** | Google Colab, Jupyter Notebook |
+
+---
 
 ## 🔒 Security & Best Practices
-Sensitive credentials (such as API keys and access tokens) are handled securely using environment variables (`.env`) and Colab Secrets. Credentials are never hardcoded into the codebase.
+* **Zero Hardcoded Credentials:** Sensitive parameters, API tokens, and local database keys are loaded via environment variables (`.env` / Colab Secrets).
+* **Git Versioning:** Large dataset files and `.env` configs are explicitly excluded using `.gitignore`.
+
+---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/repository-name.git](https://github.com/your-username/repository-name.git)
+Install the required dependencies:
+```bash
+pip install ultralytics sahi pytorch opencv-python python-dotenv
