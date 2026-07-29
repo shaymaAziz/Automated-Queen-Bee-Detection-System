@@ -1,4 +1,4 @@
-# 🚀 [Project Name]
+# 🚀 [Automated Queen & Bee Detection System]
 
 ## 📌 Overview
 **[Project Name]** is an automated software testing and framework solution designed to perform end-to-end (E2E) testing, API validation, and performance checks. Built with security and scalability in mind, it leverages modern automation tools to ensure high-quality software delivery and seamless CI/CD integration.
